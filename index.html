@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Seavena | Personal Card</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: radial-gradient(circle at top, #1a001f, #000);
+      color: white;
+      overflow-x: hidden;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 40px 20px;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 20px;
+      padding: 30px;
+      box-shadow: 0 0 30px rgba(255, 0, 150, 0.15);
+      backdrop-filter: blur(10px);
+    }
+
+    h1 {
+      font-size: 42px;
+      margin: 0;
+      background: linear-gradient(90deg, #ff4d6d, #c77dff, #ff006e);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      text-align: center;
+    }
+
+    .subtitle {
+      text-align: center;
+      opacity: 0.7;
+      margin-top: 10px;
+      letter-spacing: 2px;
+    }
+
+    section {
+      margin-top: 30px;
+    }
+
+    h2 {
+      color: #ff4d6d;
+      font-size: 20px;
+      margin-bottom: 10px;
+    }
+
+    p {
+      line-height: 1.6;
+      opacity: 0.9;
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .tag {
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: rgba(255, 0, 150, 0.15);
+      border: 1px solid rgba(255, 0, 150, 0.3);
+      font-size: 12px;
+    }
+
+    .links a {
+      display: inline-block;
+      margin-right: 10px;
+      margin-top: 10px;
+      color: #c77dff;
+      text-decoration: none;
+      border-bottom: 1px dashed #c77dff;
+    }
+
+    .links a:hover {
+      color: #ff4d6d;
+      border-bottom-color: #ff4d6d;
+    }
+
+    .glow {
+      position: fixed;
+      width: 400px;
+      height: 400px;
+      background: #ff006e;
+      filter: blur(150px);
+      opacity: 0.15;
+      top: -100px;
+      left: -100px;
+      z-index: -1;
+    }
+
+    .glow2 {
+      position: fixed;
+      width: 400px;
+      height: 400px;
+      background: #7b2cbf;
+      filter: blur(150px);
+      opacity: 0.15;
+      bottom: -100px;
+      right: -100px;
+      z-index: -1;
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <div class="glow"></div>
+  <div class="glow2"></div>
+
+  <div class="container">
+    <div class="card">
+
+      <h1>Seavena</h1>
+      <div class="subtitle">dark aesthetic personal card ✦ визитка</div>
+
+      <section>
+        <h2>About me / Про меня</h2>
+        <p>
+          Я — Seavena. This is my small digital space.  
+          Место, где собраны мои мысли, стиль, энергия и настроение.
+          Я люблю ночную эстетику, море, неон и свободу быть собой.
+        </p>
+      </section>
+
+      <section>
+        <h2>Goals & Dreams / Цели и мечты</h2>
+        <div class="tags">
+          <div class="tag">travel the world ✈</div>
+          <div class="tag">find my path</div>
+          <div class="tag">be financially independent</div>
+          <div class="tag">study & grow</div>
+          <div class="tag">create something meaningful</div>
+          <div class="tag">океан, море, свобода</div>
+        </div>
+      </section>
+
+      <section>
+        <h2>Socials / Ссылки</h2>
+        <div class="links">
+          <a href="#" target="_blank">Instagram</a>
+          <a href="#" target="_blank">Telegram</a>
+          <a href="#" target="_blank">TikTok</a>
+          <a href="#" target="_blank">YouTube</a>
+        </div>
+      </section>
+
+    </div>
+  </div>
+
+</body>
+</html>
